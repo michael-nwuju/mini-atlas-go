@@ -1,0 +1,4 @@
+http_addr: ":8081"
+grpc_addr: ":9091"
+shard_id: "shard-1"
+replica_set: ["shard-1a", "shard-1b", "shard-1c"]

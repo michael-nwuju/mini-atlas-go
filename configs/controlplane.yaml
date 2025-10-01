@@ -1,0 +1,10 @@
+http_addr: ":8082"
+shards:
+  - id: shard-1
+    nodes:
+      - host: shard1
+        grpc: ":9091"
+      - host: shard2
+        grpc: ":9091"
+      - host: shard3
+        grpc: ":9091"
